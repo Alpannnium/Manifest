@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <!-- Remote -->
+  <remote name="my" fetch="https://github.com/Alpannnium" />
+
+  <!-- Tree -->
+  <project path="device/xiaomi/ginkgo" name="android_device_xiaomi_ginkgo" remote="my" revision="lineage-22.2" clone-depth="1" />
+  <project path="vendor/xiaomi/ginkgo" name="android_vendor_xiaomi_ginkgo" remote="my" revision="lineage-22.2" clone-depth="1" />
+  <project path="kernel/xiaomi/sm6125" name="android_kernel_xiaomi_sm6125" remote="my" revision="lineage-22.2" clone-depth="1" />
+  <project path="device/xiaomi/sm6125-common" name="android_device_xiaomi_sm6125-common" remote="my" revision="lineage-22.2" clone-depth="1" />
+  <project path="vendor/xiaomi/sm6125-common" name="android_vendor_xiaomi_sm6125-common" remote="my" revision="lineage-22.2" clone-depth="1" />
+</manifest>
